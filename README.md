@@ -18,10 +18,10 @@ The purpose of this document is to provide an example readme file for an SE375 F
 \
 ########################################################################################
 # Problem Definition
-For this project we are studying the effects of different factors on the Statapult. Our goal distance was... 
-and the experimental design we chose was... 
-because...
-\
+For this project we are studying the effects of different factors on the Statapult. Our goal distance was approximately 20 inches. 
+
+The experimental design we chose was a full factorial experiment testing the Hook position, Stop Angle Pin position, and Projectile type. We held the tension pin variable at fixed position 4, which was the lowest tension level we deemed adequate to reach around 20 inches in distance. We chose a full factorial to ensure data replication and completeness accounting for all variables.
+
 Here's an example Table. 
 ##### Table 1. Factors and Low/High Settings
 
