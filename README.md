@@ -39,6 +39,7 @@ Here's an example Table.
 ########################################################################################
 # Project Goal
 The primary goal of this experiment is to identify the optimal Statapult configuration that acheives a target projectile launch of **20** inches with minimal error.
+
 ########################################################################################
 # Design
 
