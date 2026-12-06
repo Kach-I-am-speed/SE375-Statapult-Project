@@ -69,7 +69,7 @@ Design Selection
 # Data Inspection :dark_sunglasses:
 In this section, I want to present the boxplot visualization that I have in my output folder which is a result of the R script.
 \
-![Boxplots of treatments](output/treatment_boxplot.png "Boxplot of Treatments")
+![Boxplots of treatments](output/Screenshot%202026-12-06%20164707.png)
 *Figure 1 depicts the shot distances by treatment combination. The average of each combination is represented by the line in the center of the box. There are outliers in two of the combinations. 
 
 \
