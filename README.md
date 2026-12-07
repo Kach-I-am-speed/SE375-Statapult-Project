@@ -83,7 +83,7 @@ The purpose of ANOVA is to test whether the differences observed between group a
 #####################################################################################
 # ANOVA Analysis
 
-![Full 3 Factor ANOVA](output/Screenshot 2026-12-06 221801.png)
+![Full 3 Factor ANOVA](output/Screenshot%202026-12-06%20221801.png)
 
 None of the two-way or three-way interactions are statistically significant (all p > 0.23), indicating that the effects of hook position, stop angle, and projectile surface act independently without amplifying or offsetting one another. 
 #####################################################################################
@@ -91,8 +91,8 @@ None of the two-way or three-way interactions are statistically significant (all
 The purpose of Regression is to determine which Statapult factors are statistically signficant for affecting the launch distance. Regresion also measures overall predictive fit with adjusted R squared, explaining the percentage of the total variation in launch distance by the chosen Statapult variables versus unexplianed test noise. 
 #####################################################################################
 # Regression Analysis
-![Q-Q Plot](output/Screenshot 2026-12-06 164245.png)
-![Residuals vs Fitted Plot](output/Screenshot 2026-12-06 163609.png)
+![Q-Q Plot](output/Screenshot%202026-12-06%20164245.png)
+![Residuals vs Fitted Plot](output/Screenshot%202026-12-06%20163609.png)
 
 - Residuals stay roughly centered around zero across all fitted values holding linearity.
 - Residuals vs. Fitted plot fans outward as launch distance increases showing non constant variance.
