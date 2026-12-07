@@ -79,3 +79,5 @@ fligner.test(obs ~ interaction(hook, stop, projectile),
 
 summary(mod)
 drop1(mod, test = "F")
+
+summary(aov(obs ~ hook * stop * projectile, data = df))
